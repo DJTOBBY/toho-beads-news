@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-11-09",
+  "updatedAt": "2026-11-23",
   "articles": [
+    {
+      "id": "eureka-opulence-echo-collection-2026-10",
+      "title": "米Eureka Crystal Beads、TOHOビーズを使った「Opulence Echo Collection」を10月の月替わりキットに",
+      "category": "コラボ",
+      "country": "アメリカ",
+      "date": "2026-10-01",
+      "summary": "アメリカのビーズ専門店Eureka Crystal Beadsが、2026年10月の月替わりビーズキット「Opulence Echo Collection」を発表。いちじくの豊かな色合いをイメージした深い紫・バイオレットに、メタリックなヘマタイト・ガンメタルのクールトーンや、ピンク・オレンジ・グリーンのアクセントを組み合わせたパレット。TOHOデミ11/0のメタリックアメジストガンメタルをアクセントに使用し、MIYUKIビーズやKrakovskiクリスタルなどと組み合わせたセット内容になっている。",
+      "sourceName": "Eureka Crystal Beads",
+      "sourceUrl": "https://www.eurekacrystalbeads.com/blogs/whats-in-the-opulence-echo-collection",
+      "verificationQuote": "Toho DEMI 11/0 Seed Beads AMETHYST GUNMETAL METALLIC (2.5\" Tube)"
+    },
+    {
+      "id": "column-yoruba-ade-beaded-crown",
+      "title": "【コラム】ヨルバの王冠ビーズ刺繍――ナイジェリア、権威を物語る「アデ」",
+      "category": "コラム",
+      "country": "ナイジェリア",
+      "date": "2026-11-23",
+      "summary": "西アフリカ・ナイジェリアのヨルバ人社会では、王(オバ)が被る円錐形の王冠「アデ」にガラスビーズの刺繍が施され、王個人ではなく王権そのものを象徴する。米ブルックリン美術館所蔵のアデは、イケレのオゴガ、オニジャグボ・オバソロ・アロウォロドゥ(在位1890-1928)のもので、顔を隠すビーズのベールが王を神格化し、始祖オドゥドゥワが初代の王冠を授かったとする伝承が込められている。ビーズ装飾は王や祭司にのみ許された特権とされる。※本コラムはTOHOビーズとの直接の関連を確認したものではなく、世界のビーズ文化を紹介する読み物です。",
+      "sourceName": "Brooklyn Museum",
+      "sourceUrl": "https://www.brooklynmuseum.org/objects/4813"
+    },
     {
       "id": "apparel-x-toho-beads-feature-2025",
       "title": "アパレル業界向けB2Bサイト「ApparelX」にTOHOビーズが出店、量産時の品質安定性をアピール",
